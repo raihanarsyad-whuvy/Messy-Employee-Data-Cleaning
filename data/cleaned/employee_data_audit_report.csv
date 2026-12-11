@@ -1,0 +1,11 @@
+﻿Metric,Value
+Total Rows,1020
+Total Columns,17
+Missing Values,0
+Duplicate Rows,0
+Duplicate Employee IDs,0
+Invalid Join Dates,0
+Invalid Emails,0
+Suspicious Phone Numbers,1020
+Age Values Imputed,211
+Salary Values Imputed,24
